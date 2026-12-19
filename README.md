@@ -8,6 +8,8 @@ Your original files are never modified. Every change is previewed first and only
 
 **[⬇ Download the latest version](../../releases/latest)** · macOS 15 or later · Apple Silicon and Intel
 
+**Free to try:** save or export 3 times for free. **[Buy a license key](https://buy.polar.sh/polar_cl_ypNs5NNf7zraxna8TMfEuRqH7tcYaoVRcUdIA3ieW70)** for unlimited saving and exporting: 99 SEK, one-time, on up to 2 Macs.
+
 > This repository hosts the app downloads, screenshots and documentation. The source code is private.
 
 ## What it does
@@ -50,6 +52,13 @@ Your original files are never modified. Every change is previewed first and only
    - Right-click (or Control-click) the app, choose **Open**, then **Open** again.
    - On recent macOS versions, you may instead have to go to **System Settings ▸ Privacy & Security**, scroll down and click **Open Anyway**.
 4. Drag your stems (WAV, AIFF, FLAC, MP3, M4A) into the window, or use **Import**.
+
+## Free version and license key
+
+- **Free version:** every feature works. You can save a project or export audio **3 times** in total.
+- **License key:** unlocks unlimited saving and exporting. It costs **99 SEK**, one-time, and works on up to **2 Macs**. [Buy it here](https://buy.polar.sh/polar_cl_ypNs5NNf7zraxna8TMfEuRqH7tcYaoVRcUdIA3ieW70); payment is handled by Polar.
+- **Activate:** after the purchase, sign in to the [Polar customer portal](https://polar.sh/moran-software/portal) with your email (the order confirmation email links there) and copy the key (`STEMLAB-…`). In the app, choose **StemLab AI ▸ Unlock StemLab AI…** (or click the "Free" note in the status bar), paste the key and click **Activate**. This needs an internet connection once; after that the app also works offline.
+- **Move to another Mac:** go to **Settings ▸ License ▸ Deactivate This Mac**, or free a Mac in the [Polar customer portal](https://polar.sh/moran-software/portal).
 
 ## Good to know
 
