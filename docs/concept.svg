@@ -1,0 +1,132 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="820" viewBox="0 0 1600 820" font-family="-apple-system, 'SF Pro Display', 'Helvetica Neue', Arial, sans-serif">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#14121c"/><stop offset="1" stop-color="#1d1a2b"/>
+    </linearGradient>
+    <linearGradient id="core" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#2a2540"/><stop offset="1" stop-color="#221e34"/>
+    </linearGradient>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="9" markerHeight="9" orient="auto">
+      <path d="M0,0 L10,5 L0,10 z" fill="#8a84b8"/>
+    </marker>
+  </defs>
+  <rect width="1600" height="820" fill="url(#bg)"/>
+  <text x="800" y="78" text-anchor="middle" font-size="46" font-weight="700" fill="#ffffff">StemLab AI</text>
+  <text x="800" y="116" text-anchor="middle" font-size="21" fill="#b9b4d6">A native macOS studio for AI-generated stems: restore, mix, master – and rebuild the song as editable MIDI</text>
+
+  <!-- Inmatning: stems -->
+  <text x="150" y="196" text-anchor="middle" font-size="17" font-weight="600" fill="#b9b4d6" letter-spacing="2">AI STEMS (e.g. Suno)</text>
+  <g font-size="17" font-weight="600" fill="#fff">
+    <g transform="translate(40,220)">
+      <rect width="220" height="78" rx="12" fill="#2b2838"/><rect width="6" height="78" rx="3" fill="#f28f4d"/>
+      <text x="20" y="28">Vocals</text>
+      <path d="M20,52 q10,-16 20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0 t20,0" stroke="#f28f4d" stroke-width="3" fill="none"/>
+    </g>
+    <g transform="translate(40,316)">
+      <rect width="220" height="78" rx="12" fill="#2b2838"/><rect width="6" height="78" rx="3" fill="#5cb8f0"/>
+      <text x="20" y="28">Drums</text>
+      <g stroke="#5cb8f0" stroke-width="3"><path d="M24,40v26M54,46v14M84,38v30M114,46v14M144,40v26M174,46v14M200,38v30"/></g>
+    </g>
+    <g transform="translate(40,412)">
+      <rect width="220" height="78" rx="12" fill="#2b2838"/><rect width="6" height="78" rx="3" fill="#a07cf0"/>
+      <text x="20" y="28">Bass</text>
+      <rect x="20" y="46" width="180" height="12" rx="6" fill="#a07cf0" opacity="0.85"/>
+    </g>
+    <g transform="translate(40,508)">
+      <rect width="220" height="78" rx="12" fill="#2b2838"/><rect width="6" height="78" rx="3" fill="#5ed69a"/>
+      <text x="20" y="28">Keys · Synths · Strings</text>
+      <path d="M20,52 l15,-8 l15,14 l15,-12 l15,10 l15,-14 l15,12 l15,-6 l15,8 l15,-12 l15,10 l15,-4" stroke="#5ed69a" stroke-width="3" fill="none"/>
+    </g>
+  </g>
+  <text x="150" y="626" text-anchor="middle" font-size="15" fill="#8a84b8">Originals are never modified</text>
+
+  <!-- Kärnan -->
+  <rect x="330" y="176" width="900" height="480" rx="22" fill="url(#core)" stroke="#4b4475" stroke-width="2"/>
+  <text x="780" y="214" text-anchor="middle" font-size="17" font-weight="600" fill="#b9b4d6" letter-spacing="2">STEMLAB AI · SWIFT + AVAUDIOENGINE</text>
+
+  <g font-size="16" fill="#d8d4ee">
+    <g transform="translate(360,236)">
+      <rect width="270" height="390" rx="16" fill="#2e2945"/>
+      <text x="22" y="42" font-size="22" font-weight="700" fill="#fff">1 · Analyze</text>
+      <text x="22" y="78">Loudness (LUFS, true peak)</text>
+      <text x="22" y="106">Spectrum &amp; harshness</text>
+      <text x="22" y="134">Sibilance, resonances</text>
+      <text x="22" y="162">Bleed between stems</text>
+      <text x="22" y="190">Time-resolved problems</text>
+      <g transform="translate(22,226)">
+        <rect width="226" height="130" rx="10" fill="#1a1726"/>
+        <g opacity="0.9">
+          <rect x="10" y="88" width="14" height="32" fill="#5a2a8c"/><rect x="28" y="60" width="14" height="60" fill="#8c3a8a"/>
+          <rect x="46" y="30" width="14" height="90" fill="#d0567a"/><rect x="64" y="46" width="14" height="74" fill="#ef7a55"/>
+          <rect x="82" y="20" width="14" height="100" fill="#f7a64a"/><rect x="100" y="54" width="14" height="66" fill="#ef7a55"/>
+          <rect x="118" y="70" width="14" height="50" fill="#d0567a"/><rect x="136" y="40" width="14" height="80" fill="#f7a64a"/>
+          <rect x="154" y="76" width="14" height="44" fill="#8c3a8a"/><rect x="172" y="62" width="14" height="58" fill="#d0567a"/>
+          <rect x="190" y="92" width="14" height="28" fill="#5a2a8c"/>
+        </g>
+      </g>
+    </g>
+    <g transform="translate(645,236)">
+      <rect width="270" height="390" rx="16" fill="#2e2945"/>
+      <text x="22" y="42" font-size="22" font-weight="700" fill="#fff">2 · Restore &amp; mix</text>
+      <text x="22" y="78">De-ess, resonance control</text>
+      <text x="22" y="106">EQ, compression, width</text>
+      <text x="22" y="134">Your Audio Unit plug-ins</text>
+      <text x="22" y="162">Mastering to −14 LUFS</text>
+      <g transform="translate(22,196)">
+        <rect width="226" height="160" rx="10" fill="#1a1726"/>
+        <text x="14" y="30" font-size="15" font-weight="600" fill="#c7a7ff">Claude as engineer</text>
+        <text x="14" y="58" font-size="14" fill="#d8d4ee">Proposes concrete changes</text>
+        <text x="14" y="82" font-size="14" fill="#d8d4ee">via validated tool calls</text>
+        <rect x="14" y="102" width="92" height="36" rx="8" fill="#0a84ff"/>
+        <text x="60" y="126" text-anchor="middle" font-size="15" font-weight="600" fill="#fff">Approve</text>
+        <text x="120" y="126" font-size="14" fill="#8a84b8">⌘Z undo</text>
+      </g>
+    </g>
+    <g transform="translate(930,236)">
+      <rect width="270" height="390" rx="16" fill="#2e2945"/>
+      <text x="22" y="42" font-size="22" font-weight="700" fill="#fff">3 · Reconstruct</text>
+      <text x="22" y="78">Audio → MIDI notes</text>
+      <text x="22" y="106">Drums → GM drum notes</text>
+      <text x="22" y="134">Renders through installed</text>
+      <text x="22" y="156">instruments, compares sound</text>
+      <text x="22" y="184">Best match chosen</text>
+      <g transform="translate(22,206)">
+        <rect width="226" height="150" rx="10" fill="#1a1726"/>
+        <g fill="#5ed69a">
+          <rect x="12" y="20" width="40" height="8" rx="2"/><rect x="58" y="36" width="24" height="8" rx="2"/><rect x="88" y="28" width="52" height="8" rx="2"/>
+          <rect x="146" y="44" width="30" height="8" rx="2"/><rect x="180" y="20" width="34" height="8" rx="2"/>
+        </g>
+        <g fill="#5cb8f0"><rect x="12" y="70" width="8" height="8"/><rect x="40" y="70" width="8" height="8"/><rect x="68" y="70" width="8" height="8"/><rect x="96" y="70" width="8" height="8"/><rect x="124" y="70" width="8" height="8"/><rect x="152" y="70" width="8" height="8"/><rect x="180" y="70" width="8" height="8"/><rect x="26" y="86" width="8" height="8"/><rect x="82" y="86" width="8" height="8"/><rect x="138" y="86" width="8" height="8"/></g>
+        <text x="12" y="126" font-size="14" fill="#d8d4ee">Electric Piano 1</text>
+        <text x="214" y="126" text-anchor="end" font-size="14" font-weight="700" fill="#5ed69a">Match 80</text>
+      </g>
+    </g>
+  </g>
+
+  <!-- Pilar -->
+  <path d="M268,400 L314,400" stroke="#8a84b8" stroke-width="3"/><path d="M312,392 L326,400 L312,408 z" fill="#8a84b8"/>
+  <path d="M1238,330 L1284,304" stroke="#8a84b8" stroke-width="3"/><path d="M1279,297 L1294,298 L1286,311 z" fill="#8a84b8"/>
+  <path d="M1238,500 L1284,526" stroke="#8a84b8" stroke-width="3"/><path d="M1286,519 L1294,532 L1279,533 z" fill="#8a84b8"/>
+
+  <!-- Resultat -->
+  <text x="1440" y="196" text-anchor="middle" font-size="17" font-weight="600" fill="#b9b4d6" letter-spacing="2">RESULTS</text>
+  <g transform="translate(1300,220)">
+    <rect width="280" height="170" rx="14" fill="#2b2838"/>
+    <text x="20" y="38" font-size="20" font-weight="700" fill="#fff">Studio-ready mix</text>
+    <text x="20" y="68" font-size="15" fill="#d8d4ee">WAV 16/24/32-bit · mix or stems</text>
+    <text x="20" y="94" font-size="15" fill="#d8d4ee">−14 LUFS · ≤ −1 dBTP</text>
+    <path d="M20,140 q12,-30 24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0 t24,0" stroke="#0a84ff" stroke-width="3" fill="none"/>
+  </g>
+  <g transform="translate(1300,440)">
+    <rect width="280" height="186" rx="14" fill="#2b2838"/>
+    <text x="20" y="38" font-size="20" font-weight="700" fill="#fff">Editable MIDI song</text>
+    <text x="20" y="68" font-size="15" fill="#d8d4ee">Piano roll · instrument per track</text>
+    <text x="20" y="94" font-size="15" fill="#d8d4ee">Multi-track .mid export</text>
+    <g fill="#a07cf0"><rect x="20" y="118" width="60" height="9" rx="2"/><rect x="88" y="118" width="40" height="9" rx="2"/><rect x="136" y="118" width="70" height="9" rx="2"/></g>
+    <g fill="#5ed69a"><rect x="40" y="138" width="50" height="9" rx="2"/><rect x="98" y="150" width="46" height="9" rx="2"/><rect x="152" y="138" width="60" height="9" rx="2"/></g>
+    <g fill="#5cb8f0"><rect x="20" y="166" width="8" height="8"/><rect x="60" y="166" width="8" height="8"/><rect x="100" y="166" width="8" height="8"/><rect x="140" y="166" width="8" height="8"/><rect x="180" y="166" width="8" height="8"/><rect x="220" y="166" width="8" height="8"/></g>
+  </g>
+
+  <text x="800" y="720" text-anchor="middle" font-size="18" fill="#b9b4d6">No fake features · every change previewed, approved and undoable · heavy work never on the audio thread</text>
+  <text x="800" y="756" text-anchor="middle" font-size="15" fill="#8a84b8">It restores sound quality – it does not hide that music is AI-generated</text>
+</svg>
