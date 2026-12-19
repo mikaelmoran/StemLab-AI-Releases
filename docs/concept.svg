@@ -74,7 +74,7 @@
       <text x="22" y="162">Mastering to −14 LUFS</text>
       <g transform="translate(22,196)">
         <rect width="226" height="160" rx="10" fill="#1a1726"/>
-        <text x="14" y="30" font-size="15" font-weight="600" fill="#c7a7ff">Claude as engineer</text>
+        <text x="14" y="30" font-size="15" font-weight="600" fill="#c7a7ff">AI assistant as engineer</text>
         <text x="14" y="58" font-size="14" fill="#d8d4ee">Proposes concrete changes</text>
         <text x="14" y="82" font-size="14" fill="#d8d4ee">via validated tool calls</text>
         <rect x="14" y="102" width="92" height="36" rx="8" fill="#0a84ff"/>
