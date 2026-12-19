@@ -2,7 +2,7 @@
 
 ![StemLab AI concept](docs/concept.png)
 
-**StemLab AI** is a native macOS app for stems exported from AI music tools such as Suno. It analyzes, restores, mixes and masters the stems. It can also rebuild the whole song as editable MIDI, played by the instruments on your Mac that sound most like the original.
+**StemLab AI** is a native macOS app for stems exported from AI music tools such as Suno. It analyzes, restores, mixes and masters the stems.
 
 Your original files are never modified. Every change is previewed first and only applied when you approve it, and everything can be undone.
 
@@ -34,38 +34,13 @@ Your original files are never modified. Every change is previewed first and only
 - **Privacy:** your audio is never sent. Only measurements are sent, plus spectrogram images when the assistant asks for them.
 - **Requirements:** an account with the AI provider. Sign in or enter an API key under **StemLab AI ▸ Settings**. The key is stored in the macOS Keychain.
 
-### Rebuild the song as MIDI
-- **Reconstruct Instrument:**
-  - Turns a stem into MIDI notes.
-  - Renders those notes through each instrument installed on your Mac.
-  - Compares every rendering with the original: timbre, tonal balance, attack and decay, brightness, noise, attack sharpness and dynamics.
-  - Picks the closest match automatically and fine-tunes it.
-  - You see the score, can listen to the original and the reconstruction, and can choose a runner-up instead.
-- **Reconstruct Song:** does this for every stem at once. Drums become General MIDI drum notes (kick, snare, hi-hats, crash) and get the closest drum kit.
-- **MIDI Arrangement window (⇧⌘M):**
-  - all MIDI tracks;
-  - listen to the MIDI, the originals or both;
-  - change sounds;
-  - transpose;
-  - edit notes in a piano roll;
-  - export the whole song as a multi-track `.mid` file for Logic, FL Studio, Ableton and other apps.
-
 ## Screenshots
 
-![MIDI Arrangement](docs/images/midi-arrangement.png)
-*Reconstruct Song turned five stems into MIDI. In this demo, the stems were made with Apple's built-in instruments, and StemLab picked the correct sound for every one.*
-
-![Reconstruct Instrument](docs/images/reconstruct-instrument.png)
-*Reconstruct Instrument: every candidate sound is rendered and compared with the original.*
-
 ![Spectrogram and Cleanup Studio](docs/images/spectrogram-cleanup-studio.png)
-*Spectrogram view and the Cleanup Studio.*
+*Spectrogram view and the Cleanup Studio with Make Song Studio-Ready.*
 
 ![Main window](docs/images/main-window.png)
 *Stems, mixer and the per-track effect chain.*
-
-![Reconstruct Song](docs/images/reconstruct-song.png)
-![MIDI tracks next to the original stems](docs/images/main-window-midi-tracks.png)
 
 ## Install
 
@@ -79,12 +54,6 @@ Your original files are never modified. Every change is previewed first and only
 ## Good to know
 
 - **AI-generated music:** StemLab improves sound quality. It does **not** hide that music is AI-generated; declare AI use where a platform asks for it.
-- **Sound matching** can only be as good as the instruments you have installed. Apple's built-in General MIDI sounds give a usable sketch; third-party instruments give better matches.
-- **Transcription:**
-  - Clean single-line parts (bass, lead, melody) transcribe well.
-  - Chords are approximate.
-  - Drum transcription covers kick, snare, hi-hats and crash.
-- **MIDI timing:** MIDI files use exact timing at 120 BPM; they do not follow the song's bar grid.
 - **Plug-in formats:** only Audio Units; VST3 is not supported.
 
 ## Feedback
